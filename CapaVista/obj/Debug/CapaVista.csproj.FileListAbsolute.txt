@@ -1,0 +1,11 @@
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\bin\Debug\CapaVista.dll
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\bin\Debug\CapaVista.pdb
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\obj\Debug\CapaVista.csproj.AssemblyReference.cache
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\obj\Debug\CapaVista.csproj.CoreCompileInputs.cache
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\obj\Debug\CapaVista.dll
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\obj\Debug\CapaVista.pdb
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\obj\Debug\CapaVista.Consulta.resources
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\obj\Debug\CapaVista.csproj.GenerateResource.cache
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\bin\Debug\CapaControlador.dll
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\bin\Debug\CapaControlador.pdb
+C:\Users\lopez\OneDrive\Escritorio\UMG\Ing Sistemas\8vo. Ciclo\Analisis de Sistemas ll\Proyecto\Hoteleria-San-Carlos\Entregas Individual\Capacitacion MVC\Proyecto3\CapaVista\obj\Debug\CapaVista.csproj.CopyComplete
